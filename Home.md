@@ -12,4 +12,4 @@ A relay is an electrically operated switch. It consists of a set of input termin
 There are two tags. The blue one is already set to response a correct identify number to the reader. The white card is just a blank RFID card. When the blue tag get close to the RFID reader, the relay would charge the electric door lock to unlock, discharge it after 3 seconds. Nothing happen for white card get close to the reader. RFID is a common way to identify people to access restricted area.  
 
 4. Demo video link: 
-
+demo.mp4
