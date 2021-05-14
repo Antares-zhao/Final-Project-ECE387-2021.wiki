@@ -13,3 +13,8 @@ There are two tags. The blue one is already set to response a correct identify n
 
 4. Demo video link: 
 demo.mp4
+
+5. Electric lock
+Maximum voltage: 5V
+How it works：Charge it to unlock, discharge it to lock. 
+Reminder: cannot charge more than 5 seconds or the lock may overheated. 
